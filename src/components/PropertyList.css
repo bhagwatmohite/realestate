@@ -1,0 +1,53 @@
+.property-slider-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.property-slider {
+  overflow: hidden;
+  width: 100%;
+}
+
+.slider-inner {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.property-item {
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.slider-btn.prev {
+  left: 0;
+}
+
+.slider-btn.next {
+  right: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .property-item {
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .property-item {
+    flex: 0 0 100%;
+  }
+}
