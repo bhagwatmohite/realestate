@@ -496,12 +496,13 @@ import { useEffect, useState } from "react";
 import "./PropertyList.css";
 
 const properties = [
-  { img: "/ui/images/img_1.jpg", price: "$1,291,000", address: "5232 California Fake, Ave. 21BC", city: "California, USA", beds: 2, baths: 2 },
-  { img: "/ui/images/img_2.jpg", price: "$1,291,000", address: "5232 California Fake, Ave. 21BC", city: "California, USA", beds: 2, baths: 2 },
-  { img: "/ui/images/img_3.jpg", price: "$1,291,000", address: "5232 California Fake, Ave. 21BC", city: "California, USA", beds: 2, baths: 2 },
-  { img: "/ui/images/img_4.jpg", price: "$1,291,000", address: "5232 California Fake, Ave. 21BC", city: "California, USA", beds: 2, baths: 2 },
-  { img: "/ui/images/img_5.jpg", price: "$1,291,000", address: "5232 California Fake, Ave. 21BC", city: "California, USA", beds: 2, baths: 2 },
-  { img: "/ui/images/img_6.jpg", price: "$1,291,000", address: "5232 California Fake, Ave. 21BC", city: "California, USA", beds: 2, baths: 2 },
+  { img: "/ui/images/img_1.jpg", price: "₹1,291,000", address: "5232 wadpoan sheri, pune , maharashtra", city: "Pune, Maharashtra", beds: 2, baths: 2 },
+  { img: "/ui/images/img_2.jpg", price: "₹1,291,000", address: "5232 kharadi, pune , Maharashtra", city: "Pune, Maharashtra", beds: 2, baths: 2 },
+  { img: "/ui/images/img_3.jpg", price: "₹1,291,000", address: "5232 rahatani phata, kalewadi chinchwad", city: "Pune, Maharashtra", beds: 2, baths: 2 },
+  { img: "/ui/images/img_4.jpg", price: "₹1,291,000", address: "5232 viman nagar , pune , maharashtra", city: "Pune, Maharashtra", beds: 2, baths: 2 },
+  { img: "/ui/images/img_4.jpg", price: "₹1,291,000", address: "5232 wagho;i , pune", city: "Pune, Maharashtra", beds: 2, baths: 2 },
+  { img: "/ui/images/img_5.jpg", price: "₹1,291,000", address: "5232 hadpasar , pune", city: "Pune, Maharashtra", beds: 2, baths: 2 },
+  { img: "/ui/images/img_6.jpg", price: "₹1,291,000", address: "5232 Kothrud , pune ", city: "Pune, Maharashtra", beds: 2, baths: 2 },
 ];
 
 const PropertyList = () => {
@@ -538,7 +539,7 @@ const PropertyList = () => {
       setCurrentIndex((prev) =>
         prev < properties.length - visibleSlides ? prev + 1 : 0
       );
-    }, 3000);
+    }, 5000);
     return () => clearInterval(interval);
   }, [visibleSlides]);
 

@@ -10,9 +10,9 @@ const Team = () => {
                 Our Agents
               </h2>
               <p className="text-black-50">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam
-                enim pariatur similique debitis vel nisi qui reprehenderit totam?
-                Quod maiores.
+                Our experienced agents are dedicated to helping you find the perfect property.
+                With expert guidance and personalized service, we make your real estate journey
+                smooth, transparent, and stress-free.
               </p>
             </div>
           </div>

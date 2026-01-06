@@ -64,7 +64,7 @@ const Cursor = () => {
 
   // Initialize AOS only once
   useEffect(() => {
-    AOS.init({ duration: 1000 });
+    AOS.init({ duration: 2000 });
   }, []);
 
   // Update background image every 3 seconds
@@ -122,6 +122,39 @@ const Cursor = () => {
         }}
       >
         <h1 className="heading text-white" data-aos="fade-up">
+          Find Your Dream Home with us
+        </h1>
+        <div
+          className="text-white fs-4 fw-semibold"
+          data-aos="fade-up"
+        >
+          <a
+            href="tel:+917057857829"
+            className="text-white d-block mb-2"
+            style={{ textDecoration: "none" }}
+          >
+            📞 +91 9370007001
+          </a>
+
+          <a
+            href="tel:+919876543210"
+            className="text-white d-block mb-2"
+            style={{ textDecoration: "none" }}
+          >
+            📞 +91 7447804640
+          </a>
+
+          <a
+            href="tel:+919112233445"
+            className="text-white d-block"
+            style={{ textDecoration: "none" }}
+          >
+            📞 +91 7057857829
+          </a>
+        </div>
+
+
+        <h1 className="heading text-white" data-aos="fade-up">
           Easiest way to find your dream home
         </h1>
 
@@ -135,7 +168,7 @@ const Cursor = () => {
           <input
             type="text"
             className="form-control px-4"
-            placeholder="Your ZIP code or City. e.g. New York"
+            placeholder="Your ZIP code or City."
           />
           <button type="submit" className="btn btn-primary">
             Search

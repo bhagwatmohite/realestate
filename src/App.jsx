@@ -21,7 +21,6 @@ function App() {
       <Information></Information>
       <Team></Team>
       <Footer></Footer>
-      {/* <Home></Home> */}
     </>
   )
 }

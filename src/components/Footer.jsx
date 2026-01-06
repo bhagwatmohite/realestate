@@ -8,12 +8,13 @@ const Footer = () => {
             <div className="col-lg-4">
               <div className="widget">
                 <h3>Contact</h3>
-                <address>43 Raymouth Rd. Baltemoer, London 3910</address>
+                <address>wadgaon sheri, Pune , Maharashtra</address>
                 <ul className="list-unstyled links">
-                  <li><a href="tel://11234567890">+1(123)-456-7890</a></li>
-                  <li><a href="tel://11234567890">+1(123)-456-7890</a></li>
+                  <li><a href="tel://11234567890">+91-9370007001</a></li>
+                  <li><a href="tel://11234567890">+91-7447804640</a></li>
+                  <li><a href="tel://11234567890">+91-7057857829</a></li>
                   <li>
-                    <a href="mailto:info@mydomain.com">info@mydomain.com</a>
+                    <a href="mailto:swastik@gmail.com">swastik@gmail.com</a>
                   </li>
                 </ul>
               </div>
@@ -94,13 +95,13 @@ const Footer = () => {
                   document.write(new Date().getFullYear());
                 </script>
                 . All Rights Reserved. &mdash; Designed with love by
-                <a href="https://untree.co">Untree.co</a>
+                {/* <a href="https://untree.co">Untree.co</a> */} Swastik Developer
                 {/* <!-- License information: https://untree.co/license/ --> */}
               </p>
-              <div>
+              {/* <div>
                 Distributed by
                 <a href="https://themewagon.com/" target="_blank">themewagon</a>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
