@@ -5,7 +5,11 @@ const Services = () => {
 
       <section className="features-1">
         <div className="container">
+
           <div className="row">
+            <h2 className="font-weight-bold heading text-primary mb-4">
+              Our Services
+            </h2>
             <div className="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
               <div className="box-feature">
                 <span className="flaticon-house"></span>
