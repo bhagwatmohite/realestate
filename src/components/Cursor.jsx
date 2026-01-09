@@ -129,7 +129,7 @@ const Cursor = () => {
           data-aos="fade-up"
         >
           <a
-            href="tel:+917057857829"
+            href="tel:+919370007001"
             className="text-white d-block mb-2"
             style={{ textDecoration: "none" }}
           >
@@ -137,7 +137,7 @@ const Cursor = () => {
           </a>
 
           <a
-            href="tel:+919876543210"
+            href="tel:+917447804640"
             className="text-white d-block mb-2"
             style={{ textDecoration: "none" }}
           >
@@ -145,7 +145,7 @@ const Cursor = () => {
           </a>
 
           <a
-            href="tel:+919112233445"
+            href="tel:+917057857829"
             className="text-white d-block"
             style={{ textDecoration: "none" }}
           >
